@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "qPpnF8itC5I=",
+  "dgSpecHash": "rpnJLvfN8TM=",
   "success": true,
-  "projectFilePath": "/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/Shin-Megami-Tensei.Tests.csproj",
+  "projectFilePath": "/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/Shin-Megami-Tensei.Tests.csproj",
   "expectedPackageFiles": [
     "/Users/tomas/.nuget/packages/coverlet.collector/6.0.2/coverlet.collector.6.0.2.nupkg.sha512",
     "/Users/tomas/.nuget/packages/microsoft.codecoverage/17.11.1/microsoft.codecoverage.17.11.1.nupkg.sha512",

@@ -1,0 +1,12 @@
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/bin/Debug/net8.0/Shin-Megami-Tensei-Model.deps.json
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/bin/Debug/net8.0/Shin-Megami-Tensei-Model.dll
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/bin/Debug/net8.0/Shin-Megami-Tensei-Model.pdb
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/obj/Debug/net8.0/Shin-Megami-Tensei-Model.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/obj/Debug/net8.0/Shin-Megami-Tensei-Model.AssemblyInfoInputs.cache
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/obj/Debug/net8.0/Shin-Megami-Tensei-Model.AssemblyInfo.cs
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/obj/Debug/net8.0/Shin-Megami-Tensei-Model.csproj.CoreCompileInputs.cache
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/obj/Debug/net8.0/Shin-Megami-Tensei-Model.sourcelink.json
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/obj/Debug/net8.0/Shin-Megami-Tensei-Model.dll
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/obj/Debug/net8.0/refint/Shin-Megami-Tensei-Model.dll
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/obj/Debug/net8.0/Shin-Megami-Tensei-Model.pdb
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Model/obj/Debug/net8.0/ref/Shin-Megami-Tensei-Model.dll
