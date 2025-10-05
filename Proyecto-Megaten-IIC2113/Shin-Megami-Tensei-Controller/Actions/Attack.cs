@@ -1,4 +1,4 @@
-using Shin_Megami_Tensei.Models;
+using Shin_Megami_Tensei_Model.Models;
 
 namespace Shin_Megami_Tensei.Actions;
 

@@ -1,4 +1,4 @@
-namespace Shin_Megami_Tensei.Models;
+namespace Shin_Megami_Tensei_Model.Models;
 public class Unit
 {
     public string Name { get; set; } = "";

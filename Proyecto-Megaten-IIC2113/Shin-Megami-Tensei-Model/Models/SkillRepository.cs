@@ -1,6 +1,6 @@
 using System.Text.Json;
 
-namespace Shin_Megami_Tensei.Models;
+namespace Shin_Megami_Tensei_Model.Models;
 
 public sealed class SkillRepository
 {

@@ -533,12 +533,12 @@ C:/Users/colas/Downloads/Proyecto-Megaten-IIC2113/Proyecto-Megaten-IIC2113/Shin-
 /Users/tomas/Desktop/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/obj/Debug/net8.0/ref/Shin-Megami-Tensei.Tests.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/.msCoverageSourceRootsMapping_Shin-Megami-Tensei.Tests
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/CoverletSourceRootsMapping_Shin-Megami-Tensei.Tests
-/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/xunit.runner.visualstudio.testadapter.dll
-/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/xunit.runner.reporters.netcoreapp10.dll
-/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/xunit.runner.utility.netcoreapp10.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-Controller.deps.json
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-Controller.runtimeconfig.json
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-Controller
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/xunit.runner.visualstudio.testadapter.dll
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/xunit.runner.reporters.netcoreapp10.dll
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/xunit.runner.utility.netcoreapp10.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei.Tests.deps.json
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei.Tests.runtimeconfig.json
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei.Tests.dll
@@ -623,9 +623,11 @@ C:/Users/colas/Downloads/Proyecto-Megaten-IIC2113/Proyecto-Megaten-IIC2113/Shin-
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/zh-Hant/Microsoft.TestPlatform.CrossPlatEngine.resources.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/zh-Hant/Microsoft.VisualStudio.TestPlatform.Common.resources.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-Controller.dll
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-Model.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-View.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-Controller.pdb
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-View.pdb
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-Model.pdb
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/obj/Debug/net8.0/Shin-Megami-Tensei.Tests.csproj.AssemblyReference.cache
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/obj/Debug/net8.0/Shin-Megami-Tensei.Tests.GeneratedMSBuildEditorConfig.editorconfig
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/obj/Debug/net8.0/Shin-Megami-Tensei.Tests.AssemblyInfoInputs.cache
@@ -638,5 +640,3 @@ C:/Users/colas/Downloads/Proyecto-Megaten-IIC2113/Proyecto-Megaten-IIC2113/Shin-
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/obj/Debug/net8.0/Shin-Megami-Tensei.Tests.pdb
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/obj/Debug/net8.0/Shin-Megami-Tensei.Tests.genruntimeconfig.cache
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/obj/Debug/net8.0/ref/Shin-Megami-Tensei.Tests.dll
-/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-Model.dll
-/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei.Tests/bin/Debug/net8.0/Shin-Megami-Tensei-Model.pdb

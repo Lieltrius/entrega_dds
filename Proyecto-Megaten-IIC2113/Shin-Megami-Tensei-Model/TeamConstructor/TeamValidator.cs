@@ -1,6 +1,6 @@
 namespace Shin_Megami_Tensei.TeamConstructor;
 
-using Shin_Megami_Tensei.Models;
+using Shin_Megami_Tensei_Model.Models;
 
 using System.Linq;
 

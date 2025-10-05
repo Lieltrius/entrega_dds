@@ -1,6 +1,6 @@
 namespace Shin_Megami_Tensei.TeamConstructor;
 
-using Models;
+using Shin_Megami_Tensei_Model.Models;
 
 public class TeamBuilder
 {

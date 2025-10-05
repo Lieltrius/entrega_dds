@@ -1,9 +1,8 @@
 ﻿using Shin_Megami_Tensei_View;
 using Shin_Megami_Tensei_View.ConsoleLib;
-using Shin_Megami_Tensei.Models;
+using Shin_Megami_Tensei_Model.Models;
 using Shin_Megami_Tensei.TeamConstructor;
 using Shin_Megami_Tensei.Actions;
-using Shin_Megami_Tensei_Model;
 
 namespace Shin_Megami_Tensei;
 

@@ -94,8 +94,10 @@ C:/Users/colas/Downloads/Proyecto-Megaten-IIC2113/Proyecto-Megaten-IIC2113/Shin-
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/bin/Debug/net8.0/Shin-Megami-Tensei-Controller.runtimeconfig.json
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/bin/Debug/net8.0/Shin-Megami-Tensei-Controller.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/bin/Debug/net8.0/Shin-Megami-Tensei-Controller.pdb
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/bin/Debug/net8.0/Shin-Megami-Tensei-Model.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/bin/Debug/net8.0/Shin-Megami-Tensei-View.dll
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/bin/Debug/net8.0/Shin-Megami-Tensei-View.pdb
+/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/bin/Debug/net8.0/Shin-Megami-Tensei-Model.pdb
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/obj/Debug/net8.0/Shin-Megami-Tensei-Controller.csproj.AssemblyReference.cache
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/obj/Debug/net8.0/Shin-Megami-Tensei-Controller.GeneratedMSBuildEditorConfig.editorconfig
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/obj/Debug/net8.0/Shin-Megami-Tensei-Controller.AssemblyInfoInputs.cache
@@ -108,5 +110,3 @@ C:/Users/colas/Downloads/Proyecto-Megaten-IIC2113/Proyecto-Megaten-IIC2113/Shin-
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/obj/Debug/net8.0/Shin-Megami-Tensei-Controller.pdb
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/obj/Debug/net8.0/Shin-Megami-Tensei-Controller.genruntimeconfig.cache
 /Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/obj/Debug/net8.0/ref/Shin-Megami-Tensei-Controller.dll
-/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/bin/Debug/net8.0/Shin-Megami-Tensei-Model.dll
-/Users/tomas/Desktop/UC/10mo_cemestre/diseno_detallado_de_software/entregas/entrega_dds/Proyecto-Megaten-IIC2113/Shin-Megami-Tensei-Controller/bin/Debug/net8.0/Shin-Megami-Tensei-Model.pdb
